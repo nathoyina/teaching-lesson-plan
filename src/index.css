@@ -1,0 +1,55 @@
+@import 'tailwindcss';
+@import './styles/slides.css';
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+  body {
+    @apply m-0 min-h-dvh bg-slate-950 text-slate-100;
+  }
+}
+
+/* TipTap / ProseMirror */
+.tiptap {
+  outline: none;
+}
+.tiptap p {
+  margin: 0 0 0.75em;
+}
+.tiptap ul,
+.tiptap ol {
+  margin: 0.5em 0 0.75em 1.25em;
+  padding: 0;
+}
+.tiptap h1,
+.tiptap h2,
+.tiptap h3 {
+  margin: 0.75em 0 0.5em;
+  line-height: 1.25;
+  font-weight: 600;
+}
+.tiptap code {
+  font-family: ui-monospace, monospace;
+  background: rgba(148, 163, 184, 0.2);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.tiptap img,
+.tiptap-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 0.5em 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
